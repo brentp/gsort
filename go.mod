@@ -1,12 +1,12 @@
 module github.com/brentp/gsort
 
-go 1.24.5
+go 1.25
 
 require (
 	github.com/alexflint/go-arg v1.6.0
 	github.com/brentp/xopen v0.0.0-20220602092336-8ece9a01569d
 	github.com/gogetdata/ggd-utils v1.0.0
-	github.com/klauspost/compress v1.18.1
+	github.com/klauspost/compress v1.20.2
 	github.com/pkg/errors v0.9.1
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
 )
